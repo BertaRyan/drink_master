@@ -522,6 +522,10 @@ p{
     top: 60px;
     right:-150px;
   }
+  .cocktail-form{
+    padding:0 20px;
+    width:90%;
+  }
 }
 
 .cocktail-body{
