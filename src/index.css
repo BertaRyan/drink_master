@@ -527,7 +527,21 @@ p{
     width:90%;
   }
 }
-
+@media (max-width:560px){
+  .banner p{
+    font-size:18px;
+  }
+  .banner{
+    top:40px;
+    right:-130px;
+  }
+}
+@media (max-width:500px){
+    .banner {
+        top: 40px;
+        right: -80px;
+      }
+}
 .cocktail-body{
   display:flex;
  
